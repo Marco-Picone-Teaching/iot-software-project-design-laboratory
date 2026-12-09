@@ -1,0 +1,20 @@
+{
+  "mqtt": {
+    "host": "localhost",
+    "port": 1883,
+    "topic_prefix": "f1"
+  },
+  "replay": {
+    "speed": 1.0
+  },
+  "collector": {
+    "http_host": "0.0.0.0",
+    "http_port": 7070
+  },
+  "drivers": {
+    "ANT": {
+      "car_number": 12,
+      "dataset": "../dataset/telemetry_processed.csv"
+    }
+  }
+}
